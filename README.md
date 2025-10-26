@@ -13,7 +13,8 @@
 - Assigned customers to High, Mid and Low-value segments
 - Calculated key metrices: total revenues 
 
-🖥️ Query: [1_customer_segmentation.sql](/Scripts/1_customer_segmentation.sql)
+🖥️ Query: ![1_customer_segmentation.sql](/Images/customer_segmentation.png)
+
 
 **📈 Visualization:** 
 
